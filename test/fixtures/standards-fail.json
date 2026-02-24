@@ -1,0 +1,62 @@
+{
+  "form_data": {
+    "Select Client Account": "Marriott Perimeter Center",
+    "Is New Client": false,
+    "Service Date": "2026-02-24",
+    "Arrival Time": "08:00",
+    "Departure Time": "09:30",
+    "Completed by": "Bri Finley",
+    "Services Performed Today": ["Watered plants", "Pruned/trimmed plants", "Removed dead leaves/debris", "Cleaned containers/pots"],
+    "Any Issues or Concerns?": ["Low light conditions affecting plants", "Container drainage issues"],
+    "Overall Account Plant Health": "Good - Plants healthy, minor maintenance needed",
+    "Is This Account Up To AHP Standards?": "No",
+    "Service Notes & Details": "Several lobby plants are not at AHP presentation standards — the peace lilies near check-in have brown tips from the AC vent directly above and the containers in the conference wing are visibly salt-stained. The overall plant health is OK but the visual presentation is below what we should be delivering for a hotel property. The facilities team has moved plants without telling us — two large dracaenas are now in a dark corner with no natural light.",
+    "List Replacements Needed": "",
+    "Replacement Date": "",
+    "Submission Timestamp": "2026-02-24T13:45:00.000Z",
+    "Service Photo Count": 4,
+    "Social Media Photo Count": 0,
+    "Replacement Photo Count": 0
+  },
+  "client_data": {
+    "Account_Name": "Marriott Perimeter Center",
+    "Account_Type": "Commercial",
+    "Billing_Contact": "Sandra Torres",
+    "Billing_Email": "storres@marriottperimeter.com",
+    "Phone": "770-555-4400",
+    "Service_Frequency": "Weekly",
+    "Service_Day": "Monday",
+    "Fee_Per_Visit": 195,
+    "Square_Customer_ID": "SQ-10087",
+    "Assigned_Tech": "Bri Finley",
+    "Status": "Active",
+    "Notes": "High-visibility hotel account. Lobby must look immaculate at all times. Facilities team sometimes moves plants.",
+    "Estimated_Service_Hours": 1.5,
+    "Monthly_Rate": 780,
+    "Billing_Method": "Standard",
+    "Total_Plants": 52,
+    "Preferred_Email_Frequency": "every-visit"
+  },
+  "recent_visits": [
+    {
+      "Date": "2026-02-17",
+      "Services_Performed": "Watered plants, Pruned/trimmed plants, Removed dead leaves/debris",
+      "Issues": "Low light conditions affecting plants",
+      "Plant_Health": "Good - Plants healthy, minor maintenance needed",
+      "Standards": "Yes",
+      "Notes": "Corner plants a bit leggy from low light but overall presentable.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 88
+    },
+    {
+      "Date": "2026-02-10",
+      "Services_Performed": "Watered plants, Fertilized plants",
+      "Issues": "None - everything looks great",
+      "Plant_Health": "Good - Plants healthy, minor maintenance needed",
+      "Standards": "Yes",
+      "Notes": "Great visit. Lobby looking sharp.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 85
+    }
+  ]
+}

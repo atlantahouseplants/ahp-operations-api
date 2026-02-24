@@ -1,0 +1,72 @@
+{
+  "form_data": {
+    "Select Client Account": "Perkins & Will",
+    "Is New Client": false,
+    "Service Date": "2026-02-24",
+    "Arrival Time": "13:00",
+    "Departure Time": "14:20",
+    "Completed by": "Bri Finley",
+    "Services Performed Today": ["Watered plants", "Pest treatment applied", "Removed dead leaves/debris", "Pruned/trimmed plants"],
+    "Any Issues or Concerns?": ["Pest infestation detected", "Overwatering evident", "Disease symptoms visible"],
+    "Overall Account Plant Health": "Poor - Issues require attention",
+    "Is This Account Up To AHP Standards?": "No",
+    "Service Notes & Details": "This account is in bad shape. The fiddle leaf figs on the 4th floor are severely infested with spider mites — webbing visible on most leaves. The pothos wall on 3rd has root rot from a broken drainage system — I found standing water under the planters. The aglaonema in the reception area has bacterial leaf spot spreading to multiple stems. Applied systemic insecticide to all affected areas and removed the worst infected material. The drainage issue on 3rd floor needs immediate attention — this will kill the wall if not fixed within the week.",
+    "List Replacements Needed": "",
+    "Replacement Date": "",
+    "Submission Timestamp": "2026-02-24T18:25:00.000Z",
+    "Service Photo Count": 6,
+    "Social Media Photo Count": 0,
+    "Replacement Photo Count": 0
+  },
+  "client_data": {
+    "Account_Name": "Perkins & Will",
+    "Account_Type": "Commercial",
+    "Billing_Contact": "Rachel Kim",
+    "Billing_Email": "rachel.kim@perkinswill.com",
+    "Phone": "404-555-3390",
+    "Service_Frequency": "Weekly",
+    "Service_Day": "Tuesday",
+    "Fee_Per_Visit": 165,
+    "Square_Customer_ID": "SQ-30041",
+    "Assigned_Tech": "Bri Finley",
+    "Status": "Active",
+    "Notes": "Architecture firm with living plant wall on 3rd floor. High-end client, very design conscious.",
+    "Estimated_Service_Hours": 1.25,
+    "Monthly_Rate": 660,
+    "Billing_Method": "Standard",
+    "Total_Plants": 68,
+    "Preferred_Email_Frequency": "every-visit"
+  },
+  "recent_visits": [
+    {
+      "Date": "2026-02-17",
+      "Services_Performed": "Watered plants, Removed dead leaves/debris",
+      "Issues": "Pest infestation detected",
+      "Plant_Health": "Fair - Some concerns, monitoring needed",
+      "Standards": "Yes",
+      "Notes": "Spotted early signs of spider mites on the figs. Applied neem oil. Will monitor.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 72
+    },
+    {
+      "Date": "2026-02-10",
+      "Services_Performed": "Watered plants, Pruned/trimmed plants, Fertilized plants",
+      "Issues": "Low light conditions affecting plants",
+      "Plant_Health": "Fair - Some concerns, monitoring needed",
+      "Standards": "Yes",
+      "Notes": "Plants look a bit stressed. Asked about lighting — they changed the blinds schedule.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 78
+    },
+    {
+      "Date": "2026-02-03",
+      "Services_Performed": "Watered plants, Pruned/trimmed plants",
+      "Issues": "None - everything looks great",
+      "Plant_Health": "Good - Plants healthy, minor maintenance needed",
+      "Standards": "Yes",
+      "Notes": "Good visit, everything healthy.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 75
+    }
+  ]
+}

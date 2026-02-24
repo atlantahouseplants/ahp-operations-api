@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/analyze-visit.js": {
+      "maxDuration": 30
+    }
+  }
+}

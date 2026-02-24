@@ -1,0 +1,62 @@
+{
+  "form_data": {
+    "Select Client Account": "Concord Group",
+    "Is New Client": false,
+    "Service Date": "2026-02-24",
+    "Arrival Time": "10:00",
+    "Departure Time": "10:50",
+    "Completed by": "Bri Finley",
+    "Services Performed Today": ["Watered plants", "Pruned/trimmed plants", "Removed dead leaves/debris"],
+    "Any Issues or Concerns?": ["None - everything looks great"],
+    "Overall Account Plant Health": "Good - Plants healthy, minor maintenance needed",
+    "Is This Account Up To AHP Standards?": "Yes",
+    "Service Notes & Details": "Good visit overall. Most plants are thriving. However there are a few that need to be swapped out — they've been declining slowly for a few weeks and are past the point of recovery. Logged replacements below.",
+    "List Replacements Needed": "6 inch pothos in the lobby reception desk is completely dead — soil bone dry and stems gone mushy. 10 inch bird of paradise in the main conference room has broken its main stem — too damaged to recover. 4 inch ZZ plant on the windowsill in office 214 has yellowed out entirely. About 3-4 of the small succulent arrangements near the elevator lobby need refreshing — they're dried out and past saving.",
+    "Replacement Date": "2026-03-03",
+    "Submission Timestamp": "2026-02-24T15:00:00.000Z",
+    "Service Photo Count": 2,
+    "Social Media Photo Count": 0,
+    "Replacement Photo Count": 4
+  },
+  "client_data": {
+    "Account_Name": "Concord Group",
+    "Account_Type": "Commercial",
+    "Billing_Contact": "Diana Osei",
+    "Billing_Email": "dosei@concordgroup.com",
+    "Phone": "404-555-6612",
+    "Service_Frequency": "Weekly",
+    "Service_Day": "Tuesday",
+    "Fee_Per_Visit": 95,
+    "Square_Customer_ID": "SQ-44521",
+    "Assigned_Tech": "Bri Finley",
+    "Status": "Active",
+    "Notes": "Mid-size office, 2 floors. Conference room gets a lot of natural light.",
+    "Estimated_Service_Hours": 0.75,
+    "Monthly_Rate": 380,
+    "Billing_Method": "Standard",
+    "Total_Plants": 31,
+    "Preferred_Email_Frequency": "every-visit"
+  },
+  "recent_visits": [
+    {
+      "Date": "2026-02-17",
+      "Services_Performed": "Watered plants, Removed dead leaves/debris",
+      "Issues": "None - everything looks great",
+      "Plant_Health": "Good - Plants healthy, minor maintenance needed",
+      "Standards": "Yes",
+      "Notes": "Lobby pothos looking a bit sad — keeping an eye on it.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 44
+    },
+    {
+      "Date": "2026-02-10",
+      "Services_Performed": "Watered plants, Pruned/trimmed plants, Fertilized plants",
+      "Issues": "None - everything looks great",
+      "Plant_Health": "Good - Plants healthy, minor maintenance needed",
+      "Standards": "Yes",
+      "Notes": "Good visit. Conference room bird of paradise getting massive.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 48
+    }
+  ]
+}

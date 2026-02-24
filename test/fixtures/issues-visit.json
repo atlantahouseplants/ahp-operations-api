@@ -1,0 +1,62 @@
+{
+  "form_data": {
+    "Select Client Account": "Heritage Distribution",
+    "Is New Client": false,
+    "Service Date": "2026-02-24",
+    "Arrival Time": "11:00",
+    "Departure Time": "12:10",
+    "Completed by": "Bri Finley",
+    "Services Performed Today": ["Watered plants", "Pest treatment applied", "Removed dead leaves/debris"],
+    "Any Issues or Concerns?": ["Pest infestation detected", "Disease symptoms visible"],
+    "Overall Account Plant Health": "Fair - Some concerns, monitoring needed",
+    "Is This Account Up To AHP Standards?": "Yes",
+    "Service Notes & Details": "Found fungus gnats on the pothos near the loading dock entrance and white powdery mildew on the dracaena in the break room. Applied neem oil treatment to all affected plants. Removed heavily infected leaves. Will need to monitor next visit.",
+    "List Replacements Needed": "",
+    "Replacement Date": "",
+    "Submission Timestamp": "2026-02-24T16:15:00.000Z",
+    "Service Photo Count": 3,
+    "Social Media Photo Count": 0,
+    "Replacement Photo Count": 0
+  },
+  "client_data": {
+    "Account_Name": "Heritage Distribution",
+    "Account_Type": "Commercial",
+    "Billing_Contact": "Marcus Webb",
+    "Billing_Email": "mwebb@heritagedist.com",
+    "Phone": "404-555-8821",
+    "Service_Frequency": "Bi-weekly",
+    "Service_Day": "Tuesday",
+    "Fee_Per_Visit": 120,
+    "Square_Customer_ID": "SQ-22198",
+    "Assigned_Tech": "Bri Finley",
+    "Status": "Active",
+    "Notes": "Large warehouse with break room and lobby plants. Loading dock area tends to run dry.",
+    "Estimated_Service_Hours": 1.0,
+    "Monthly_Rate": 240,
+    "Billing_Method": "Standard",
+    "Total_Plants": 38,
+    "Preferred_Email_Frequency": "every-visit"
+  },
+  "recent_visits": [
+    {
+      "Date": "2026-02-10",
+      "Services_Performed": "Watered plants, Pruned/trimmed plants",
+      "Issues": "Underwatering evident",
+      "Plant_Health": "Fair - Some concerns, monitoring needed",
+      "Standards": "Yes",
+      "Notes": "Break room plants showing drought stress. Advised client to check thermostat — it's drying things out fast.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 58
+    },
+    {
+      "Date": "2026-01-27",
+      "Services_Performed": "Watered plants, Fertilized plants, Removed dead leaves/debris",
+      "Issues": "None - everything looks great",
+      "Plant_Health": "Good - Plants healthy, minor maintenance needed",
+      "Standards": "Yes",
+      "Notes": "Good visit. Plants recovering well from winter.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 62
+    }
+  ]
+}

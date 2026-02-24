@@ -1,0 +1,62 @@
+{
+  "form_data": {
+    "Select Client Account": "Iris O4W",
+    "Is New Client": false,
+    "Service Date": "2026-02-24",
+    "Arrival Time": "09:30",
+    "Departure Time": "10:15",
+    "Completed by": "Bri Finley",
+    "Services Performed Today": ["Watered plants", "Pruned/trimmed plants", "Removed dead leaves/debris"],
+    "Any Issues or Concerns?": ["None - everything looks great"],
+    "Overall Account Plant Health": "Good - Plants healthy, minor maintenance needed",
+    "Is This Account Up To AHP Standards?": "Yes",
+    "Service Notes & Details": "All plants looking healthy. Rotated ficus near window. New growth on snake plants — clients commented they love the look.",
+    "List Replacements Needed": "",
+    "Replacement Date": "",
+    "Submission Timestamp": "2026-02-24T14:30:00.000Z",
+    "Service Photo Count": 2,
+    "Social Media Photo Count": 1,
+    "Replacement Photo Count": 0
+  },
+  "client_data": {
+    "Account_Name": "Iris O4W",
+    "Account_Type": "Commercial",
+    "Billing_Contact": "Jane Smith",
+    "Billing_Email": "jane@iriso4w.com",
+    "Phone": "404-555-1234",
+    "Service_Frequency": "Weekly",
+    "Service_Day": "Monday",
+    "Fee_Per_Visit": 85,
+    "Square_Customer_ID": "SQ-12345",
+    "Assigned_Tech": "Bri Finley",
+    "Status": "Active",
+    "Notes": "",
+    "Estimated_Service_Hours": 0.75,
+    "Monthly_Rate": 340,
+    "Billing_Method": "Standard",
+    "Total_Plants": 24,
+    "Preferred_Email_Frequency": "every-visit"
+  },
+  "recent_visits": [
+    {
+      "Date": "2026-02-17",
+      "Services_Performed": "Watered plants, Pruned/trimmed plants",
+      "Issues": "None - everything looks great",
+      "Plant_Health": "Good - Plants healthy, minor maintenance needed",
+      "Standards": "Yes",
+      "Notes": "Everything looking great. New growth on the snake plants.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 42
+    },
+    {
+      "Date": "2026-02-10",
+      "Services_Performed": "Watered plants, Fertilized plants",
+      "Issues": "None - everything looks great",
+      "Plant_Health": "Good - Plants healthy, minor maintenance needed",
+      "Standards": "Yes",
+      "Notes": "Fertilized all plants. Good response from ficus.",
+      "Recap_Email": "Sent",
+      "Duration_Minutes": 44
+    }
+  ]
+}

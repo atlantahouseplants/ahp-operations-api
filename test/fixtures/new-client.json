@@ -1,0 +1,23 @@
+{
+  "form_data": {
+    "Select Client Account": "Apex Realty Partners",
+    "Is New Client": true,
+    "Service Date": "2026-02-24",
+    "Arrival Time": "14:30",
+    "Departure Time": "15:45",
+    "Completed by": "Bri Finley",
+    "Services Performed Today": ["Watered plants", "Pruned/trimmed plants", "Removed dead leaves/debris", "Cleaned containers/pots"],
+    "Any Issues or Concerns?": ["None - everything looks great"],
+    "Overall Account Plant Health": "Good - Plants healthy, minor maintenance needed",
+    "Is This Account Up To AHP Standards?": "Yes",
+    "Service Notes & Details": "First service visit for this new client. They have about 20 plants across their two-floor office suite in Midtown — mix of pothos, snake plants, ZZ plants, and a few dracaenas. Plants were a bit neglected (previous service provider) but nothing that can't be brought back to health in a few weeks. Introduced myself to the office manager, Lisa. She wants recap emails after every visit. Took stock photos of all plant locations.",
+    "List Replacements Needed": "",
+    "Replacement Date": "",
+    "Submission Timestamp": "2026-02-24T19:50:00.000Z",
+    "Service Photo Count": 5,
+    "Social Media Photo Count": 2,
+    "Replacement Photo Count": 0
+  },
+  "client_data": null,
+  "recent_visits": []
+}
